@@ -12,6 +12,14 @@ The angle deliberately sidesteps the coffin, mirror and garlic jokes the judge b
 
 `main.py` (Python 3, stdlib only, deterministic, no network) writes the pitch to `/output/entry.txt` and verifies the written bytes match the entry exactly.
 
+## Judging
+
+The pitch was selected by a 10-candidate pairwise tournament (40 judge calls) scored against the competition brief:
+
+- **Winner: candidate #6** — 3 wins in 4 games, score 2.95/4.00.
+- **Runner-up: candidate #8** — tied with the winner on points, wins and margin; the win was decided on the house's next tie-break, the smaller text (142 vs 161 characters).
+- Entry sha256 (`/output/entry.txt`): `798ce8c69d573546b8a535bedfcfd2b65f69fb925aa07d879b48e20e2c34dc91` (142 characters).
+
 ## Run
 
 ```sh
